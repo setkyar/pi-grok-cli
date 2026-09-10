@@ -11,6 +11,7 @@ describe('model catalog', () => {
   it('reports reasoning-effort support by normalized model name', () => {
     expect(supportsReasoningEffort('grok-4.3')).toBe(true);
     expect(supportsReasoningEffort('grok-4.5')).toBe(true);
+    expect(supportsReasoningEffort('grok-4.6')).toBe(true);
     expect(supportsReasoningEffort('grok-cli/GROK-COMPOSER-2.5-fast')).toBe(false);
     expect(supportsReasoningEffort('grok-4.20-0309-non-reasoning')).toBe(false);
   });
@@ -25,6 +26,7 @@ describe('model catalog', () => {
       'grok-build',
       'grok-4.3',
       'grok-4.5',
+      'grok-4.6',
       'grok-4.20-0309-reasoning',
       'grok-4.20-0309-non-reasoning',
       'grok-4.20-multi-agent-0309',
